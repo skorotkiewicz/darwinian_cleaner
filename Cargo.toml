@@ -1,0 +1,12 @@
+[package]
+name = "darwinian_cleaner"
+description = "A self-evolving system optimizer. Survival of the fastest."
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+walkdir = "2"
+sysinfo = "0.26"
+chrono = "0.4"
+rand = "0.8"
+colored = "2"
